@@ -63,3 +63,7 @@ Testing ke baad DNS ko **Automatic** par wapas karna zaroori hai.
 ## License
 
 MIT
+
+## Demo
+
+Watch the demo video on LinkedIn: [ESP32 DNS Ad Blocker demo](https://www.linkedin.com/posts/iqra-saleem-747a57433_esp32-iot-dns-ugcPost-7538874330177425408-e0gI/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAG2csGcBe8lnGQJtxzS7ZfdaoWztLpk7wng)
